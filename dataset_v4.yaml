@@ -1,0 +1,11 @@
+path: C:/jaw_coupling/staged_v4/dataset_v4_merged
+train: images/train
+val: images/val
+test: images/test
+nc: 5
+names:
+  0: assembled_pass
+  1: fail_incomplete
+  2: fail_missing_spider
+  3: fail_one_jaw
+  4: fail_misaligned
